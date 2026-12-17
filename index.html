@@ -295,24 +295,6 @@
         <div class="topic-panel" id="papers-science" role="tabpanel" aria-labelledby="tab-science" tabindex="0">
           <h3 class="topic-heading">AI for Science &amp; Healthcare</h3>
           <div class="publication-list">
-            <article class="publication featured is-preprint">
-              <div class="pub-content">
-                <h4><a href="https://arxiv.org/abs/2609.20800">JEPA-Anything: Learning Predictive Models across Different Worlds</a></h4>
-                <p class="authors">Taoyong Cui, Zhongyao Wang, <strong>Xinyue Xu</strong>, Weiyang Liu, Zhaochen Yu, Yuying Zhang, Qiang Gao, Mengyue Yang, Wanli Ouyang, Pheng Ann Heng, Yingcheng Wu, Zhenfei Yin, Ling Yang</p>
-                <div class="pub-meta">
-                  <strong>Technical Report</strong>
-                  <span>2026</span>
-                  <span class="pub-status">Preprint</span>
-                </div>
-                <div class="pub-links">
-                  <span class="tag tag-slate">AI4Science</span>
-                  <span class="tag tag-blue">World Models</span>
-                  <a href="https://arxiv.org/abs/2609.20800">Preprint</a>
-                  <a href="https://mp.weixin.qq.com/s/vEAA2UBY7w1hj19cY-bY0g">QbitAI</a>
-                </div>
-              </div>
-            </article>
-
             <article class="publication">
               <div class="pub-content">
                 <h4><a href="https://doi.org/10.1016/j.xcrp.2026.103518">Multimodal fusion of complementary material representations for generalizable and interpretable property prediction</a></h4>
@@ -394,6 +376,24 @@
                   <span class="tag tag-blue">Medical AI</span>
                   <a href="https://arxiv.org/abs/2305.15777">Paper</a>
                   <a href="https://github.com/xmed-lab/DDAug">Code</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="publication featured is-preprint" data-overview-last>
+              <div class="pub-content">
+                <h4><a href="https://arxiv.org/abs/2609.20800">JEPA-Anything: Learning Predictive Models across Different Worlds</a></h4>
+                <p class="authors">Taoyong Cui, Zhongyao Wang, <strong>Xinyue Xu</strong>, Weiyang Liu, Zhaochen Yu, Yuying Zhang, Qiang Gao, Mengyue Yang, Wanli Ouyang, Pheng Ann Heng, Yingcheng Wu, Zhenfei Yin, Ling Yang</p>
+                <div class="pub-meta">
+                  <strong>Technical Report</strong>
+                  <span>2026</span>
+                  <span class="pub-status">Preprint</span>
+                </div>
+                <div class="pub-links">
+                  <span class="tag tag-slate">AI4Science</span>
+                  <span class="tag tag-blue">World Models</span>
+                  <a href="https://arxiv.org/abs/2609.20800">Preprint</a>
+                  <a href="https://mp.weixin.qq.com/s/vEAA2UBY7w1hj19cY-bY0g">QbitAI</a>
                 </div>
               </div>
             </article>
@@ -500,6 +500,7 @@
     const overviewList = document.querySelector("#papers-overview .publication-list");
     const featuredPapers = [...document.querySelectorAll(".topic-panel .publication.featured")];
     featuredPapers.sort((a, b) =>
+      Number(a.hasAttribute("data-overview-last")) - Number(b.hasAttribute("data-overview-last")) ||
       Number(b.querySelector(".pub-meta span").textContent) - Number(a.querySelector(".pub-meta span").textContent)
     );
     overviewList.append(...featuredPapers.map(paper => paper.cloneNode(true)));
