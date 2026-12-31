@@ -4,19 +4,21 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="author" content="Xinyue (Thea) Xu">
-  <meta name="description" content="Xinyue Xu is a postdoctoral fellow at The Chinese University of Hong Kong (CUHK) and a Pivotal research fellow, working on interpretable machine learning, reasoning and evaluation, and AI for science and healthcare.">
+  <meta name="description" content="Xinyue Xu, postdoctoral fellow at CUHK and Pivotal AI Safety Research Fellow. Research on model interpretability, AI safety and verification, and AI for science and healthcare.">
   <title>Xinyue (Thea) Xu</title>
-  <link rel="stylesheet" href="stylesheet.css?v=20260930-8">
   <link rel="icon" href="images/dog.ico">
+  <link rel="stylesheet" href="stylesheet.css">
+  <script src="homepage.js" defer></script>
 </head>
 
-<body>
+<body id="top">
   <header class="site-header">
     <nav class="nav-shell" aria-label="Primary navigation">
       <a class="brand" href="#top">Xinyue (Thea) Xu</a>
       <div class="nav-links">
-        <a href="#about">About</a>
+        <a href="#about" aria-current="location">About</a>
         <a href="#research">Research</a>
+        <a href="#news">News</a>
         <a href="#publications">Publications</a>
         <a href="#honors">Honors</a>
         <a href="#service">Service</a>
@@ -33,395 +35,405 @@
     </nav>
   </header>
 
-  <main id="top">
-    <section id="about" class="hero section-shell">
-      <div class="hero-copy">
-        <div class="hero-identity">
-          <h1>About Me</h1>
-        </div>
-        <div class="hero-about">
-          <p>
-            I am a postdoctoral fellow at The Chinese University of Hong Kong (CUHK), where I work with
-            <a href="https://wyliu.com/">Prof. Weiyang Liu</a> and <a href="http://www.cse.cuhk.edu.hk/~pheng/">Prof. Pheng-Ann Heng</a>.
-            I am also a <a href="https://www.pivotal-research.org/">Pivotal AI Safety Research Fellow</a>, mentored by
-            <a href="https://peterbhase.github.io/">Dr. Peter Hase</a> of Schmidt Sciences and Stanford University.
-          </p>
-          <p>
-            I completed my PhD in Electronic and Computer Engineering at HKUST in July 2026
-            as a Hong Kong PhD Fellowship awardee, advised by
-            <a href="https://xmengli.github.io/">Prof. Xiaomeng Li</a>.
-            I also spent part of my PhD at the University of Cambridge as a visiting student, supervised by
-            <a href="https://mlg.eng.cam.ac.uk/adrian/">Prof. Adrian Weller</a> and <a href="https://wyliu.com/">Prof. Weiyang Liu</a>.
-          </p>
-          <p>
-            Before my PhD, I earned a Bachelor of Advanced Computing (Honours) at The Australian National University (ANU),
-            specializing in Intelligent Systems. My honours research was supervised by
-            <a href="https://en.wikipedia.org/wiki/Amanda_Barnard">Senior Prof. Amanda Barnard</a>
-            and <a href="https://scholar.google.com.au/citations?user=r2-lXicAAAAJ&amp;hl=en">Dr. Amanda Parker</a>.
-            I also held research internships at the National University of Singapore and the MIT CSAIL Computational Connectomics Group,
-            where I worked with <a href="https://people.csail.mit.edu/lumi/">Prof. Lu Mi</a>
-            and <a href="http://www.wanghao.in/">Prof. Hao Wang</a>.
-          </p>
-          <p class="collaboration-invitation">
-            I welcome research collaborations and would be happy to <a href="mailto:xinyuexu1999@gmail.com">hear from you</a> if our interests align.
-          </p>
-        </div>
-        <div class="profile-links" aria-label="Profile links">
-          <a href="mailto:xinyuexu1999@gmail.com">Email</a>
-          <a href="https://scholar.google.com/citations?user=9AthkQ0AAAAJ&amp;hl=zh-CN">Google Scholar</a>
-          <a href="https://www.linkedin.com/in/xinyue-thea-xu-a15984179/">LinkedIn</a>
-        </div>
+  <main class="section-shell">
+    <section id="about" class="hero" aria-labelledby="about-title">
+      <img class="profile-photo" src="images/my.png" alt="Xinyue Xu" width="309" height="457" fetchpriority="high">
+      <h1 id="about-title">About Me</h1>
+      <div class="hero-about">
+        <p>
+          I am a postdoctoral fellow at The Chinese University of Hong Kong (CUHK), working with
+          <a href="https://wyliu.com/">Prof.&nbsp;Weiyang Liu</a> and
+          <a href="http://www.cse.cuhk.edu.hk/~pheng/">Prof.&nbsp;Pheng-Ann Heng</a>.
+          I am also a <a href="https://www.pivotal-research.org/">Pivotal AI Safety Research Fellow</a>,
+          mentored by <a href="https://peterbhase.github.io/">Dr.&nbsp;Peter Hase</a> of Schmidt Sciences and Stanford University.
+        </p>
+        <p>
+          I earned my PhD in Electronic and Computer Engineering at HKUST in July 2026 as a Hong Kong PhD Fellowship awardee,
+          advised by <a href="https://xmengli.github.io/">Prof.&nbsp;Xiaomeng Li</a>.
+          I also spent time at the University of Cambridge as a visiting PhD student, supervised by
+          <a href="https://mlg.eng.cam.ac.uk/adrian/">Prof.&nbsp;Adrian Weller</a> and
+          <a href="https://wyliu.com/">Prof.&nbsp;Weiyang Liu</a>.
+        </p>
+        <p>
+          I hold a Bachelor of Advanced Computing (Honours) in Intelligent Systems from the Australian National University,
+          where <a href="https://en.wikipedia.org/wiki/Amanda_Barnard">Senior Prof.&nbsp;Amanda Barnard</a> and
+          <a href="https://scholar.google.com.au/citations?user=r2-lXicAAAAJ&amp;hl=en">Dr.&nbsp;Amanda Parker</a> supervised my honours research.
+          I also interned at the National University of Singapore and at MIT CSAIL, where I worked with
+          <a href="https://people.csail.mit.edu/lumi/">Prof.&nbsp;Lu Mi</a> and <a href="https://www.wanghao.in/">Prof.&nbsp;Hao Wang</a>
+          in the Computational Connectomics Group.
+        </p>
+        <p class="collaboration">If you're interested in a research internship or would like to collaborate, please <a href="mailto:xinyuexu1999@gmail.com">get in touch</a>.</p>
       </div>
-      <aside class="portrait-card">
-        <img class="profile-photo" src="images/my.png" alt="Xinyue Xu portrait" width="256" height="320" fetchpriority="high">
-      </aside>
-    </section>
-
-    <section id="research" class="section-shell content-grid">
-      <h2 class="section-label">Research Interests</h2>
-      <div class="section-body">
-        <ul class="research-interests">
-          <li><strong>Interpretability:</strong> Concept bottleneck models, probabilistic modeling, mechanistic interpretability.</li>
-          <li><strong>LLM Safety:</strong> Faithfulness, hallucination mitigation, reliable multimodal reasoning.</li>
-          <li><strong>AI for Science and Healthcare:</strong> Biological modeling, medical image analysis, environmental modeling.</li>
-        </ul>
+      <div class="profile-links">
+        <a href="mailto:xinyuexu1999@gmail.com">Email</a>
+        <a href="https://scholar.google.com/citations?user=9AthkQ0AAAAJ&amp;hl=en">Google Scholar</a>
+        <a href="https://www.linkedin.com/in/xinyue-thea-x-a15984179/">LinkedIn</a>
       </div>
     </section>
 
-    <section id="publications" class="section-shell content-grid">
-      <h2 class="section-label">Selected Publications</h2>
-      <div class="section-body">
-        <p class="note">* indicates equal contribution. Underlined names indicate equal advising.</p>
+    <section id="research" aria-labelledby="research-title">
+      <h2 id="research-title">Research Interests</h2>
+      <p>
+        I study the <strong>interpretability and verification of AI systems</strong>. My work on how models use concepts
+        to make decisions has led me to explore what we can verify from their behavior alone.
+      </p>
+      <ul class="research-interests">
+        <li>
+          <strong>Model Interpretability.</strong>
+          I study how concept bottleneck models make predictions (<a href="https://arxiv.org/abs/2401.14142">ECBM</a>),
+          adapt to new domains (<a href="https://arxiv.org/abs/2505.05195">CUDA</a>), and incorporate new concepts
+          (<a href="https://arxiv.org/abs/2612.33061">CABM</a>). I also explore how to interpret and guide image generation
+          in diffusion models (<a href="https://openreview.net/forum?id=UKCPaTcJAo">ECDM</a>, <a href="https://arxiv.org/abs/2609.39625">D-Scope</a>).
+        </li>
+        <li>
+          <strong>AI Safety &amp; Verification.</strong>
+          I study <a href="https://arxiv.org/abs/2611.09154">when multimodal models need to reason</a>
+          and whether their reasoning is <a href="https://aclanthology.org/2026.findings-acl.336.pdf">faithful to the evidence</a>.
+          I am also interested in using statistical tests to verify which model served a request,
+          assessing whether safeguards influenced its decisions, and auditing the actions of AI agents.
+        </li>
+        <li>
+          <strong>AI for Science &amp; Healthcare.</strong>
+          I work with domain experts to understand what models learn from
+          <a href="https://arxiv.org/abs/2612.12434">RNA sequences</a>,
+          <a href="https://openreview.net/forum?id=UjSoF5CM09">medical images</a>,
+          <a href="https://doi.org/10.1016/j.xcrp.2026.103518">crystal structures</a>, and
+          <a href="https://pubs.acs.org/doi/full/10.1021/acs.est.3c00199">environmental data</a>.
+        </li>
+      </ul>
+    </section>
 
-        <div class="publication-tabs" role="tablist" aria-label="Publication topics" hidden>
-          <button class="topic-tab" type="button" role="tab" id="tab-overview" aria-controls="papers-overview" aria-selected="true">Overview</button>
-          <button class="topic-tab" type="button" role="tab" id="tab-interpretability" aria-controls="papers-interpretability" aria-selected="false" tabindex="-1">Interpretability</button>
-          <button class="topic-tab" type="button" role="tab" id="tab-reasoning" aria-controls="papers-reasoning" aria-selected="false" tabindex="-1">Reasoning &amp; Evaluation</button>
-          <button class="topic-tab" type="button" role="tab" id="tab-science" aria-controls="papers-science" aria-selected="false" tabindex="-1">Science &amp; Healthcare</button>
+    <section id="news" aria-labelledby="news-title">
+      <h2 id="news-title">News</h2>
+      <ol class="news-list" tabindex="0" aria-labelledby="news-title">
+        <li><time datetime="2026-12">Dec 2026</time><span><a href="https://arxiv.org/abs/2609.39625">D-Scope</a> and <a href="https://arxiv.org/abs/2612.33061">CABM</a> were accepted at <strong>ICLR 2027</strong>.</span></li>
+        <li><time datetime="2026-12">Dec 2026</time><span>Our paper on <a href="https://openreview.net/forum?id=bpJCnrg2ft">concept mediation for fine-grained visual understanding</a> was published in <strong>TMLR</strong>.</span></li>
+        <li><time datetime="2026-12">Dec 2026</time><span>I was named a <strong>Great Reviewer</strong> for the October cycle of ACL Rolling Review.</span></li>
+        <li><time datetime="2026-11">Nov 2026</time><span>I joined <strong>CUHK</strong> as a postdoctoral fellow.</span></li>
+        <li><time datetime="2026-09">Sep 2026</time><span><a href="https://arxiv.org/abs/2611.09154">Learning When to Think</a> was accepted at <strong>NeurIPS 2026</strong>.</span></li>
+        <li><time datetime="2026-07">Jul 2026</time><span>I completed my PhD in Electronic and Computer Engineering at <strong>HKUST</strong>.</span></li>
+        <li><time datetime="2026-05">May 2026</time><span>I received the ICML Gold Reviewer Award.</span></li>
+      </ol>
+    </section>
+
+    <section id="publications" aria-labelledby="publications-title">
+      <h2 id="publications-title">Selected Publications</h2>
+      <div class="publication-tabs" role="tablist" aria-label="Publication topics" hidden>
+        <button type="button" role="tab" id="tab-overview" aria-controls="papers-overview" aria-selected="true">Overview</button>
+        <button type="button" role="tab" id="tab-interpretability" aria-controls="papers-interpretability" aria-selected="false" tabindex="-1">Interpretability</button>
+        <button type="button" role="tab" id="tab-reasoning" aria-controls="papers-reasoning" aria-selected="false" tabindex="-1">AI Safety &amp; Verification</button>
+        <button type="button" role="tab" id="tab-science" aria-controls="papers-science" aria-selected="false" tabindex="-1">AI for Science &amp; Healthcare</button>
+      </div>
+      <p class="note">* Equal contribution. Underlined names indicate equal advising.</p>
+
+      <div class="topic-panel" id="papers-overview" role="tabpanel" aria-labelledby="tab-overview" tabindex="0" hidden>
+        <h3>Overview</h3>
+        <div class="publication-list"></div>
+      </div>
+
+      <div class="topic-panel" id="papers-interpretability" role="tabpanel" aria-labelledby="tab-interpretability" tabindex="0">
+        <h3>Model Interpretability</h3>
+        <div class="publication-list">
+          <article class="publication featured">
+            <div class="pub-meta">
+              <strong>ICLR</strong>
+              <time datetime="2027">2027</time>
+            </div>
+            <div class="pub-content">
+              <h4><a href="https://arxiv.org/abs/2609.39625">D-Scope: Decomposing and Steering Diffusion Transformers with Sparse Autoencoders</a></h4>
+              <p class="authors"><strong>Xinyue Xu*</strong>, Jiahao Zhang*, Lijie Hu, Peter Hase, Hao Wang</p>
+              <div class="pub-links">
+                <a href="https://arxiv.org/abs/2609.39625">Paper</a>
+                <a href="https://jiahaozhang-public.github.io/d-scope/">Project</a>
+                <a href="https://jiahaozhang2003-d-scope-live.hf.space/">Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="publication featured">
+            <div class="pub-meta">
+              <strong>ICLR</strong>
+              <time datetime="2027">2027</time>
+            </div>
+            <div class="pub-content">
+              <h4><a href="https://arxiv.org/abs/2612.33061">CABM: Efficient Concept Augmentation for Interpretable Deep Models</a></h4>
+              <p class="authors">Hongbin Lin, <strong>Xinyue Xu</strong>, Juangui Xu, Ziye Chen, Yi Lu, Lijie Hu</p>
+              <div class="pub-links">
+                <a href="https://arxiv.org/abs/2612.33061">Paper</a>
+                <a href="https://github.com/HongbinLin3589/CABM">Code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="publication featured">
+            <div class="pub-meta">
+              <strong>TMLR</strong>
+              <time datetime="2026">2026</time>
+            </div>
+            <div class="pub-content">
+              <h4><a href="https://openreview.net/forum?id=bpJCnrg2ft">Concept Mediation Enables Robust Fine-Grained Visual Understanding</a></h4>
+              <p class="authors"><strong>Xinyue Xu</strong>, Yueying Hu, Hualiang Wang, Lijie Hu, Weiyang Liu, Adrian Weller, Xiaomeng Li</p>
+              <div class="pub-links">
+                <a href="https://openreview.net/pdf?id=bpJCnrg2ft">Paper</a>
+                <a href="https://github.com/xmed-lab/CM-ICL">Code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="publication is-preprint">
+            <div class="pub-meta">
+              <strong>arXiv</strong>
+              <time datetime="2026">2026</time>
+              <span class="pub-status">Preprint</span>
+            </div>
+            <div class="pub-content">
+              <h4><a href="https://arxiv.org/abs/2609.15334">Concept-Grounded Reasoning with Prompt-Driven Localization for Interpretable Structured Report Generation</a></h4>
+              <p class="authors"><strong>Xinyue Xu</strong>, Hongbin Lin, Juangui Xu, Hualiang Wang, Lehan Wang, Lijie Hu, Weiyang Liu, Adrian Weller, Xiaomeng Li</p>
+              <div class="pub-links">
+                <a href="https://arxiv.org/abs/2609.15334">Paper</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="publication featured">
+            <div class="pub-meta">
+              <strong>ICML</strong>
+              <time datetime="2025">2025</time>
+            </div>
+            <div class="pub-content">
+              <h4><a href="https://openreview.net/forum?id=ZWsjNcUDIs">Concept-Based Unsupervised Domain Adaptation</a></h4>
+              <p class="authors"><strong>Xinyue Xu*</strong>, Yueying Hu*, Hui Tang, Yi Qin, Lu Mi, Hao Wang, Xiaomeng Li</p>
+              <div class="pub-links">
+                <a href="https://arxiv.org/abs/2505.05195">Paper</a>
+                <a href="https://github.com/xmed-lab/CUDA">Code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="publication featured">
+            <div class="pub-meta">
+              <strong>ICLR</strong>
+              <time datetime="2024">2024</time>
+            </div>
+            <div class="pub-content">
+              <h4><a href="https://openreview.net/forum?id=I1quoTXZzc">Energy-Based Concept Bottleneck Models: Unifying Prediction, Concept Intervention, and Probabilistic Interpretations</a></h4>
+              <p class="authors"><strong>Xinyue Xu</strong>, Yi Qin, Lu Mi, <span class="advising">Hao Wang</span>, <span class="advising">Xiaomeng Li</span></p>
+              <div class="pub-links">
+                <a href="https://arxiv.org/abs/2401.14142">Paper</a>
+                <a href="https://github.com/xmed-lab/ECBM">Code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="publication">
+            <div class="pub-meta">
+              <strong>NeurIPS SafeGenAI Workshop</strong>
+              <time datetime="2024">2024</time>
+            </div>
+            <div class="pub-content">
+              <h4><a href="https://openreview.net/forum?id=UKCPaTcJAo">Energy-Based Conceptual Diffusion Model</a></h4>
+              <p class="authors">Yi Qin, <strong>Xinyue Xu</strong>, <span class="advising">Hao Wang</span>, <span class="advising">Xiaomeng Li</span></p>
+              <div class="pub-links">
+                <a href="https://openreview.net/forum?id=UKCPaTcJAo">Paper</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="publication">
+            <div class="pub-meta">
+              <strong>ICONIP (Oral)</strong>
+              <time datetime="2021">2021</time>
+            </div>
+            <div class="pub-content">
+              <h4><a href="https://link.springer.com/chapter/10.1007/978-3-030-92185-9_19">Classification Models for Medical Data with Interpretative Rules</a></h4>
+              <p class="authors"><strong>Xinyue Xu</strong>, Xiang Ding, Zhenyue Qin, Yang Liu</p>
+              <div class="pub-links">
+                <a href="https://link.springer.com/chapter/10.1007/978-3-030-92185-9_19">Paper</a>
+              </div>
+            </div>
+          </article>
         </div>
+      </div>
 
-        <div class="topic-panel" id="papers-overview" role="tabpanel" aria-labelledby="tab-overview" tabindex="0" hidden>
-          <h3 class="topic-heading">Overview</h3>
-          <div class="publication-list"></div>
+      <div class="topic-panel" id="papers-reasoning" role="tabpanel" aria-labelledby="tab-reasoning" tabindex="0">
+        <h3>AI Safety &amp; Verification</h3>
+        <div class="publication-list">
+          <article class="publication">
+            <div class="pub-meta">
+              <strong>NeurIPS</strong>
+              <time datetime="2026">2026</time>
+            </div>
+            <div class="pub-content">
+              <h4><a href="https://arxiv.org/abs/2611.09154">Learning When to Think: Dual-Reference Offline Optimization for Adaptive VLM Reasoning</a></h4>
+              <p class="authors">Hongbin Lin, Sizhe Zou, Juangui Xu, <strong>Xinyue Xu</strong>, Zhuoli Ouyang, Stanislav Kolchin, Chengwei Qin, Zhongxiang Dai, Yao Shu</p>
+              <div class="pub-links">
+                <a href="https://arxiv.org/abs/2611.09154">Paper</a>
+                <a href="https://github.com/HongbinLin3589/DR-BOLT">Code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="publication featured">
+            <div class="pub-meta">
+              <strong>ACL Findings</strong>
+              <time datetime="2026">2026</time>
+            </div>
+            <div class="pub-content">
+              <h4><a href="https://aclanthology.org/2026.findings-acl.336.pdf">Faithful-First Reasoning, Planning, and Acting for Multimodal LLMs</a></h4>
+              <p class="authors">Junxian Li*, <strong>Xinyue Xu*</strong>, Sai Ma*, Di Zhang, Sichao Li</p>
+              <div class="pub-links">
+                <a href="https://aclanthology.org/2026.findings-acl.336.pdf">Paper</a>
+                <a href="https://github.com/lijunxian111/Faithful-First-RPA">Code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="publication is-preprint">
+            <div class="pub-meta">
+              <strong>arXiv</strong>
+              <time datetime="2026">2026</time>
+              <span class="pub-status">Preprint</span>
+            </div>
+            <div class="pub-content">
+              <h4><a href="https://arxiv.org/abs/2511.10667">Evaluating LLM Understanding via Structured Tabular Decision Simulations</a></h4>
+              <p class="authors">Sichao Li*, <strong>Xinyue Xu*</strong>, Xiaomeng Li</p>
+              <div class="pub-links">
+                <a href="https://arxiv.org/abs/2511.10667">Paper</a>
+              </div>
+            </div>
+          </article>
         </div>
+      </div>
 
-        <div class="topic-panel" id="papers-interpretability" role="tabpanel" aria-labelledby="tab-interpretability" tabindex="0">
-          <h3 class="topic-heading">Interpretable Machine Learning</h3>
-          <div class="publication-list">
-            <article class="publication featured">
-              <div class="pub-content">
-                <h4><a href="https://arxiv.org/abs/2609.39625">D-Scope: Decomposing and Steering Diffusion Transformers with Sparse Autoencoders</a></h4>
-                <p class="authors"><strong>Xinyue Xu*</strong>, Jiahao Zhang*, Lijie Hu, Peter Hase, Hao Wang</p>
-                <div class="pub-meta">
-                  <strong>ICLR</strong>
-                  <span>2027</span>
-                </div>
-                <p>Uses sparse autoencoders to decompose and steer diffusion transformers.</p>
-                <div class="pub-links">
-                  <span class="tag tag-blue">Interpretability</span>
-                  <a href="https://arxiv.org/abs/2609.39625">Paper</a>
-                  <a href="https://jiahaozhang-public.github.io/d-scope/">Demo</a>
-                </div>
+      <div class="topic-panel" id="papers-science" role="tabpanel" aria-labelledby="tab-science" tabindex="0">
+        <h3>AI for Science &amp; Healthcare</h3>
+        <div class="publication-list">
+          <article class="publication">
+            <div class="pub-meta">
+              <strong>Cell Reports Physical Science</strong>
+              <time datetime="2026">2026</time>
+            </div>
+            <div class="pub-content">
+              <h4><a href="https://doi.org/10.1016/j.xcrp.2026.103518">Multimodal fusion of complementary material representations for generalizable and interpretable property prediction</a></h4>
+              <p class="authors">Sichao Li, Tianqing Zhu, Weijian Deng, Zixin Zhuang, <strong>Xinyue Xu</strong>, Ye Wei, Amanda Susan Barnard, Keith Tobias Butler</p>
+              <div class="pub-links">
+                <a href="https://doi.org/10.1016/j.xcrp.2026.103518">Paper</a>
               </div>
-            </article>
+            </div>
+          </article>
 
-            <article class="publication featured">
-              <div class="pub-content">
-                <h4>CABM: Efficient Concept Augmentation for Interpretable Deep Models</h4>
-                <p class="authors">Hongbin Lin, <strong>Xinyue Xu</strong>, Juangui Xu, Ziye Chen, Yi Lu, Lijie Hu</p>
-                <div class="pub-meta">
-                  <strong>ICLR</strong>
-                  <span>2027</span>
-                </div>
-                <div class="pub-links">
-                  <span class="tag tag-blue">Interpretability</span>
-                </div>
+          <article class="publication">
+            <div class="pub-meta">
+              <strong>ICLR</strong>
+              <time datetime="2026">2026</time>
+            </div>
+            <div class="pub-content">
+              <h4><a href="https://openreview.net/forum?id=UjSoF5CM09">AttTok: Marrying Attribute Tokens with Generative Pre-trained Vision-Language Models towards Medical Image Understanding</a></h4>
+              <p class="authors">Hualiang Wang, <strong>Xinyue Xu</strong>, Lehan Wang, Bin Pu, Xiaomeng Li</p>
+              <div class="pub-links">
+                <a href="https://openreview.net/forum?id=UjSoF5CM09">Paper</a>
               </div>
-            </article>
+            </div>
+          </article>
 
-            <article class="publication featured">
-              <div class="pub-content">
-                <h4>Concept Mediation Enables Robust Fine-Grained Visual Understanding</h4>
-                <p class="authors"><strong>Xinyue Xu</strong>, Yueying Hu, Hualiang Wang, Lijie Hu, Weiyang Liu, Adrian Weller, Xiaomeng Li</p>
-                <div class="pub-meta">
-                  <strong>TMLR</strong>
-                  <span>2026</span>
-                </div>
-                <div class="pub-links">
-                  <span class="tag tag-blue">Interpretability</span>
-                </div>
+          <article class="publication">
+            <div class="pub-meta">
+              <strong>GRL</strong>
+              <time datetime="2024">2024</time>
+            </div>
+            <div class="pub-content">
+              <h4><a href="https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2024GL108794">Machine Learning Models for Evaluating Biological Reactivity within Molecular Fingerprints of Dissolved Organic Matter over Time</a></h4>
+              <p class="authors">Chen Zhao, Kai Wang, Qianji Jiao, <strong>Xinyue Xu</strong>, Yuanbi Yi, Penghui Li, Julian Merder, Ding He</p>
+              <div class="pub-links">
+                <a href="https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2024GL108794">Paper</a>
               </div>
-            </article>
+            </div>
+          </article>
 
-            <article class="publication is-preprint">
-              <div class="pub-content">
-                <h4><a href="https://arxiv.org/abs/2609.15334">Concept-Grounded Reasoning with Prompt-Driven Localization for Interpretable Structured Report Generation</a></h4>
-                <p class="authors"><strong>Xinyue Xu</strong>, Hongbin Lin, Juangui Xu, Hualiang Wang, Lehan Wang, Lijie Hu, Weiyang Liu, Adrian Weller, Xiaomeng Li</p>
-                <div class="pub-meta">
-                  <strong>arXiv</strong>
-                  <span>2026</span>
-                  <span class="pub-status">Preprint</span>
-                </div>
-                <p>Combines prompt-driven lesion localization with concept-grounded reasoning for interpretable medical report generation.</p>
-                <div class="pub-links">
-                  <span class="tag tag-blue">Medical AI</span>
-                  <span class="tag tag-blue">Interpretability</span>
-                  <a href="https://arxiv.org/abs/2609.15334">Preprint</a>
-                </div>
+          <article class="publication featured">
+            <div class="pub-meta">
+              <strong>ES&amp;T</strong>
+              <time datetime="2023">2023</time>
+            </div>
+            <div class="pub-content">
+              <h4><a href="https://pubs.acs.org/doi/full/10.1021/acs.est.3c00199">Exploring the Complexities of Dissolved Organic Matter Photochemistry from the Molecular Level by Using Machine Learning Approaches</a></h4>
+              <p class="authors">Chen Zhao*, <strong>Xinyue Xu*</strong>, Hongmei Chen, Fengwen Wang, Penghui Li, Chen He, Quan Shi, Yuanbi Yi, Xiaomeng Li, Siliang Li, Ding He</p>
+              <p class="award-line">Conference version: The 6th Xiamen Symposium on Marine Environmental Sciences, <span class="award-highlight">Best Poster Award</span>.</p>
+              <div class="pub-links">
+                <a href="https://pubs.acs.org/doi/pdf/10.1021/acs.est.3c00199">Paper</a>
               </div>
-            </article>
+            </div>
+          </article>
 
-            <article class="publication featured">
-              <div class="pub-content">
-                <h4><a href="https://openreview.net/forum?id=ZWsjNcUDIs">Concept-Based Unsupervised Domain Adaptation</a></h4>
-                <p class="authors"><strong>Xinyue Xu*</strong>, Yueying Hu*, Hui Tang, Yi Qin, Lu Mi, Hao Wang, Xiaomeng Li</p>
-                <div class="pub-meta">
-                  <strong>ICML</strong>
-                  <span>2025</span>
-                </div>
-                <p>Improves interpretability and robustness of Concept Bottleneck Models under domain shifts through adversarial training.</p>
-                <div class="pub-links">
-                  <span class="tag tag-blue">Interpretability</span>
-                  <a href="https://arxiv.org/abs/2505.05195">Paper</a>
-                  <a href="https://github.com/xmed-lab/CUDA">Code</a>
-                </div>
+          <article class="publication">
+            <div class="pub-meta">
+              <strong>ICONIP (Oral)</strong>
+              <time datetime="2023">2023</time>
+            </div>
+            <div class="pub-content">
+              <h4><a href="https://arxiv.org/abs/2305.15777">Dynamic Data Augmentation via Monte-Carlo Tree Search for Prostate MRI Segmentation</a></h4>
+              <p class="authors"><strong>Xinyue Xu*</strong>, Yuhan Hsi*, Haonan Wang, Xiaomeng Li</p>
+              <div class="pub-links">
+                <a href="https://arxiv.org/abs/2305.15777">Paper</a>
+                <a href="https://github.com/xmed-lab/DDAug">Code</a>
               </div>
-            </article>
+            </div>
+          </article>
 
-            <article class="publication featured">
-              <div class="pub-content">
-                <h4><a href="https://openreview.net/forum?id=I1quoTXZzc">Energy-Based Concept Bottleneck Models: Unifying Prediction, Concept Intervention, and Probabilistic Interpretations</a></h4>
-                <p class="authors"><strong>Xinyue Xu</strong>, Yi Qin, Lu Mi, <span class="advising">Hao Wang</span>, <span class="advising">Xiaomeng Li</span></p>
-                <div class="pub-meta">
-                  <strong>ICLR</strong>
-                  <span>2024</span>
-                </div>
-                <p>A unified framework for concept-based prediction, concept correction, and fine-grained interpretations based on conditional probabilities.</p>
-                <div class="pub-links">
-                  <span class="tag tag-blue">Interpretability</span>
-                  <a href="https://arxiv.org/abs/2401.14142">Paper</a>
-                  <a href="https://github.com/xmed-lab/ECBM">Code</a>
-                </div>
+          <article class="publication featured is-preprint" data-overview-last>
+            <div class="pub-meta">
+              <strong>Technical Report</strong>
+              <time datetime="2026">2026</time>
+              <span class="pub-status">Preprint</span>
+            </div>
+            <div class="pub-content">
+              <h4><a href="https://arxiv.org/abs/2612.12434">RiboLoop: A parameter-efficient and interpretable RNA foundation Model</a></h4>
+              <p class="authors">Jiahao Zhang*, Shiyu Jiang*, <strong>Xinyue Xu</strong>, Jiayuan Ding, Hao Wang, Mohsen Guizani, Fakhreddine (Fakhri) Karray, Le Song, Chenglong Li, Adrian Weller, Yanjun Li, Lijie Hu</p>
+              <div class="pub-links">
+                <a href="https://arxiv.org/abs/2612.12434">Paper</a>
+                <a href="https://pa-interp.github.io/riboloop/">Project</a>
+                <a href="https://github.com/mbzuai-pai/RiboLoop">Code</a>
               </div>
-            </article>
+            </div>
+          </article>
 
-            <article class="publication">
-              <div class="pub-content">
-                <h4><a href="https://openreview.net/forum?id=UKCPaTcJAo">Energy-Based Conceptual Diffusion Model</a></h4>
-                <p class="authors">Yi Qin, <strong>Xinyue Xu</strong>, <span class="advising">Hao Wang</span>, <span class="advising">Xiaomeng Li</span></p>
-                <div class="pub-meta">
-                  <strong>NeurIPS SafeGenAI Workshop</strong>
-                  <span>2024</span>
-                </div>
-                <p>Unifies concept-based generation, conditional interpretation, concept debugging, intervention, and imputation under a joint energy-based formulation.</p>
-                <div class="pub-links">
-                  <span class="tag tag-blue">Interpretability</span>
-                  <a href="https://openreview.net/forum?id=UKCPaTcJAo">Paper</a>
-                </div>
+          <article class="publication featured is-preprint" data-overview-last>
+            <div class="pub-meta">
+              <strong>Technical Report</strong>
+              <time datetime="2026">2026</time>
+              <span class="pub-status">Preprint</span>
+            </div>
+            <div class="pub-content">
+              <h4><a href="https://arxiv.org/abs/2609.20800">JEPA-Anything: Learning Predictive Models across Different Worlds</a></h4>
+              <p class="authors">Taoyong Cui, Zhongyao Wang, <strong>Xinyue Xu</strong>, Weiyang Liu, Zhaochen Yu, Yuying Zhang, Qiang Gao, Mengyue Yang, Wanli Ouyang, Pheng Ann Heng, Yingcheng Wu, Zhenfei Yin, Ling Yang</p>
+              <div class="pub-links">
+                <a href="https://arxiv.org/abs/2609.20800">Paper</a>
+                <a href="https://mp.weixin.qq.com/s/vEAA2UBY7w1hj19cY-bY0g">QbitAI</a>
               </div>
-            </article>
-
-            <article class="publication">
-              <div class="pub-content">
-                <h4><a href="https://link.springer.com/chapter/10.1007/978-3-030-92185-9_19">Classification Models for Medical Data with Interpretative Rules</a></h4>
-                <p class="authors"><strong>Xinyue Xu</strong>, Xiang Ding, Zhenyue Qin, Yang Liu</p>
-                <div class="pub-meta">
-                  <strong>ICONIP (Oral)</strong>
-                  <span>2021</span>
-                </div>
-                <p>Recognizes positive SARS cases across numerical and categorical datasets, with explanatory rules generated for clearer interpretability.</p>
-                <div class="pub-links">
-                  <span class="tag tag-blue">Interpretability</span>
-                  <span class="tag tag-slate">AI4Science</span>
-                  <a href="https://link.springer.com/chapter/10.1007/978-3-030-92185-9_19">Paper</a>
-                </div>
-              </div>
-            </article>
-          </div>
+            </div>
+          </article>
         </div>
-
-        <div class="topic-panel" id="papers-reasoning" role="tabpanel" aria-labelledby="tab-reasoning" tabindex="0">
-          <h3 class="topic-heading">Reasoning &amp; Evaluation</h3>
-          <div class="publication-list">
-            <article class="publication">
-              <div class="pub-content">
-                <h4>Learning When to Think: Dual-Reference Offline Optimization for Adaptive VLM Reasoning</h4>
-                <p class="authors">Hongbin Lin, Sizhe Zou, Juangui Xu, <strong>Xinyue Xu</strong>, Zhuoli Ouyang, Stanislav Kolchin, Chengwei Qin, Zhongxiang Dai, Yao Shu</p>
-                <div class="pub-meta">
-                  <strong>NeurIPS</strong>
-                  <span>2026</span>
-                </div>
-                <div class="pub-links">
-                  <span class="tag tag-blue">Reasoning</span>
-                </div>
-              </div>
-            </article>
-
-            <article class="publication featured">
-              <div class="pub-content">
-                <h4><a href="https://aclanthology.org/2026.findings-acl.336.pdf">Faithful-First Reasoning, Planning, and Acting for Multimodal LLMs</a></h4>
-                <p class="authors">Junxian Li*, <strong>Xinyue Xu*</strong>, Sai Ma*, Di Zhang, Sichao Li</p>
-                <div class="pub-meta">
-                  <strong>ACL Findings</strong>
-                  <span>2026</span>
-                </div>
-                <p>Studies faithful-first reasoning, planning, and acting for multimodal large language models.</p>
-                <div class="pub-links">
-                  <span class="tag tag-blue">Reasoning</span>
-                  <a href="https://aclanthology.org/2026.findings-acl.336.pdf">Paper</a>
-                  <a href="https://github.com/lijunxian111/Faithful-First-RPA">Code</a>
-                </div>
-              </div>
-            </article>
-
-            <article class="publication is-preprint">
-              <div class="pub-content">
-                <h4><a href="https://arxiv.org/abs/2511.10667">Evaluating LLM Understanding via Structured Tabular Decision Simulations</a></h4>
-                <p class="authors">Sichao Li*, <strong>Xinyue Xu*</strong>, Xiaomeng Li</p>
-                <div class="pub-meta">
-                  <strong>arXiv</strong>
-                  <span>2026</span>
-                  <span class="pub-status">Preprint</span>
-                </div>
-                <div class="pub-links">
-                  <span class="tag tag-blue">Evaluation</span>
-                  <a href="https://arxiv.org/abs/2511.10667">Preprint</a>
-                </div>
-              </div>
-            </article>
-          </div>
-        </div>
-
-        <div class="topic-panel" id="papers-science" role="tabpanel" aria-labelledby="tab-science" tabindex="0">
-          <h3 class="topic-heading">AI for Science &amp; Healthcare</h3>
-          <div class="publication-list">
-            <article class="publication">
-              <div class="pub-content">
-                <h4><a href="https://doi.org/10.1016/j.xcrp.2026.103518">Multimodal fusion of complementary material representations for generalizable and interpretable property prediction</a></h4>
-                <p class="authors">Sichao Li, Tianqing Zhu, Weijian Deng, Zixin Zhuang, <strong>Xinyue Xu</strong>, Ye Wei, Amanda Susan Barnard, Keith Tobias Butler</p>
-                <div class="pub-meta">
-                  <strong>Cell Reports Physical Science</strong>
-                  <span>2026</span>
-                </div>
-                <p>Combines composition, crystal structure, and radial distribution features for interpretable material property prediction and more stable out-of-distribution generalization.</p>
-                <div class="pub-links">
-                  <span class="tag tag-slate">AI4Science</span>
-                  <span class="tag tag-blue">Interpretability</span>
-                  <a href="https://doi.org/10.1016/j.xcrp.2026.103518">Paper</a>
-                </div>
-              </div>
-            </article>
-
-            <article class="publication">
-              <div class="pub-content">
-                <h4><a href="https://openreview.net/forum?id=UjSoF5CM09">AttTok: Marrying Attribute Tokens with Generative Pre-trained Vision-Language Models towards Medical Image Understanding</a></h4>
-                <p class="authors">Hualiang Wang, <strong>Xinyue Xu</strong>, Lehan Wang, Bin Pu, Xiaomeng Li</p>
-                <div class="pub-meta">
-                  <strong>ICLR</strong>
-                  <span>2026</span>
-                </div>
-                <p>Integrates attribute tokens with generative pre-trained vision-language models for medical image understanding.</p>
-                <div class="pub-links">
-                  <span class="tag tag-blue">Medical AI</span>
-                  <span class="tag tag-blue">Interpretability</span>
-                  <a href="https://openreview.net/forum?id=UjSoF5CM09">Paper</a>
-                </div>
-              </div>
-            </article>
-
-            <article class="publication">
-              <div class="pub-content">
-                <h4><a href="https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2024GL108794">Machine Learning Models for Evaluating Biological Reactivity within Molecular Fingerprints of Dissolved Organic Matter over Time</a></h4>
-                <p class="authors">Chen Zhao, Kai Wang, Qianji Jiao, <strong>Xinyue Xu</strong>, Yuanbi Yi, Penghui Li, Julian Merder, Ding He</p>
-                <div class="pub-meta">
-                  <strong>GRL</strong>
-                  <span>2024</span>
-                </div>
-                <p>Connects molecular composition and biological reactivity in reservoir data, yielding additional interpretability beyond predictive performance.</p>
-                <div class="pub-links">
-                  <span class="tag tag-slate">AI4Science</span>
-                  <span class="tag tag-blue">Interpretability</span>
-                </div>
-              </div>
-            </article>
-
-            <article class="publication featured">
-              <div class="pub-content">
-                <h4><a href="https://pubs.acs.org/doi/full/10.1021/acs.est.3c00199">Exploring the Complexities of Dissolved Organic Matter Photochemistry from the Molecular Level by Using Machine Learning Approaches</a></h4>
-                <p class="authors">Chen Zhao*, <strong>Xinyue Xu*</strong>, Hongmei Chen, Fengwen Wang, Penghui Li, Chen He, Quan Shi, Yuanbi Yi, Xiaomeng Li, Siliang Li, Ding He</p>
-                <div class="pub-meta">
-                  <strong>ES&amp;T</strong>
-                  <span>2023</span>
-                </div>
-                <p>Integrates irradiation experiments and provides insights into estuarine dissolved organic matter transformation.</p>
-                <p class="award-line">Conference version: The 6th Xiamen Symposium on Marine Environmental Sciences, <span class="award-highlight">Best Poster Award</span>.</p>
-                <div class="pub-links">
-                  <span class="tag tag-slate">AI4Science</span>
-                  <span class="tag tag-blue">Interpretability</span>
-                  <a href="https://pubs.acs.org/doi/pdf/10.1021/acs.est.3c00199">Paper</a>
-                </div>
-              </div>
-            </article>
-
-            <article class="publication">
-              <div class="pub-content">
-                <h4><a href="https://arxiv.org/abs/2305.15777">Dynamic Data Augmentation via Monte-Carlo Tree Search for Prostate MRI Segmentation</a></h4>
-                <p class="authors"><strong>Xinyue Xu*</strong>, Yuhan Hsi*, Haonan Wang, Xiaomeng Li</p>
-                <div class="pub-meta">
-                  <strong>ICONIP (Oral)</strong>
-                  <span>2023</span>
-                </div>
-                <p>Uses efficient dynamic augmentation to reduce overfitting in limited medical image segmentation settings.</p>
-                <div class="pub-links">
-                  <span class="tag tag-blue">Medical AI</span>
-                  <a href="https://arxiv.org/abs/2305.15777">Paper</a>
-                  <a href="https://github.com/xmed-lab/DDAug">Code</a>
-                </div>
-              </div>
-            </article>
-
-            <article class="publication featured is-preprint" data-overview-last>
-              <div class="pub-content">
-                <h4><a href="https://arxiv.org/abs/2609.20800">JEPA-Anything: Learning Predictive Models across Different Worlds</a></h4>
-                <p class="authors">Taoyong Cui, Zhongyao Wang, <strong>Xinyue Xu</strong>, Weiyang Liu, Zhaochen Yu, Yuying Zhang, Qiang Gao, Mengyue Yang, Wanli Ouyang, Pheng Ann Heng, Yingcheng Wu, Zhenfei Yin, Ling Yang</p>
-                <div class="pub-meta">
-                  <strong>Technical Report</strong>
-                  <span>2026</span>
-                  <span class="pub-status">Preprint</span>
-                </div>
-                <div class="pub-links">
-                  <span class="tag tag-slate">AI4Science</span>
-                  <span class="tag tag-blue">World Models</span>
-                  <a href="https://arxiv.org/abs/2609.20800">Preprint</a>
-                  <a href="https://mp.weixin.qq.com/s/vEAA2UBY7w1hj19cY-bY0g">QbitAI</a>
-                </div>
-              </div>
-            </article>
-
-          </div>
-        </div>
-
       </div>
     </section>
 
-    <section id="honors" class="section-shell content-grid">
-      <h2 class="section-label">Honors</h2>
+    <section id="honors">
+      <h2>Selected Honors</h2>
       <div class="section-body">
         <ul class="plain-list">
           <li><span>2026</span> Pivotal AI Safety Research Fellowship</li>
           <li><span>2026</span> ICML Gold Reviewer Award</li>
           <li><span>2026</span> ACL ARR Great Reviewer (October Cycle)</li>
           <li><span>2026</span> DAAD AInet Fellow</li>
-          <li><span>2023 - 2026</span> HKUST Academic Excellence Awards (Continuing Students)</li>
-          <li><span>2022 - 2026</span> Hong Kong PhD Fellowship</li>
-          <li><span>2023 - 2025</span> HKPFS Conference Travel Allowance</li>
-          <li><span>2022 - 2023</span> HKUST RedBird PhD Award</li>
+          <li><span>2023 &ndash; 2026</span> HKUST Academic Excellence Awards for Continuing Students</li>
+          <li><span>2022 &ndash; 2026</span> Hong Kong PhD Fellowship</li>
+          <li><span>2023 &ndash; 2025</span> HKPFS Conference Travel Allowance</li>
+          <li><span>2022 &ndash; 2023</span> HKUST RedBird PhD Award</li>
         </ul>
       </div>
     </section>
 
-    <section id="service" class="section-shell content-grid">
-      <h2 class="section-label">Service</h2>
+    <section id="service">
+      <h2>Academic Service</h2>
       <div class="section-body">
         <div class="service-block">
           <h3>Reviewer</h3>
@@ -447,124 +459,28 @@
         <div class="service-block">
           <h3>Teaching</h3>
           <ul class="plain-list">
-            <li><span>Feb - Dec 2023</span> TA, ELEC 1200 A System View of Communications: from Signals to Packets, HKUST</li>
-            <li><span>Dec 2019 - Jan 2020</span> TA, Statistics of Stochastic Process &amp; Algorithms and Analysis, SJTU Summer School</li>
+            <li><span>Feb &ndash; Dec 2023</span> TA, ELEC 1200 A System View of Communications: from Signals to Packets, HKUST</li>
+            <li><span>Dec 2019 &ndash; Jan 2020</span> TA, Statistics of Stochastic Process &amp; Algorithms and Analysis, SJTU Summer School</li>
           </ul>
         </div>
       </div>
     </section>
 
-    <section class="visitor-map section-shell" aria-label="Visitor map">
+    <section class="visitor-map" aria-label="Visitor map">
       <div id="map-container">
-        <script type="text/javascript" id="mmvst_globe" src="https://mapmyvisitors.com/globe.js?d=9Xri4eOqdBgQo32ZF7dHHZ__P0nzzAORPs7NM0xVA4I" async></script>
         <a href="https://mapmyvisitors.com/web/1c8ki">Visitor statistics</a>
       </div>
+      <template id="visitor-script">
+        <script type="text/javascript" id="mmvst_globe" src="https://mapmyvisitors.com/globe.js?d=9Xri4eOqdBgQo32ZF7dHHZ__P0nzzAORPs7NM0xVA4I" async></script>
+      </template>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="section-shell footer-shell">
       <p>Original template credit: <a href="https://github.com/jonbarron/jonbarron_website">Jon Barron's academic website</a>.</p>
-      <a href="#top">Back to top</a>
+      <a href="#top">Back to top &uarr;</a>
     </div>
   </footer>
-  <script>
-    const root = document.documentElement;
-    const themeToggle = document.querySelector(".theme-toggle");
-    let savedTheme;
-    try {
-      savedTheme = localStorage.getItem("theme");
-    } catch {
-      // The toggle remains usable when browser storage is unavailable.
-    }
-
-    function setTheme(theme) {
-      root.dataset.theme = theme;
-      try {
-        localStorage.setItem("theme", theme);
-      } catch {}
-      const label = theme === "dark" ? "Switch to light mode" : "Switch to dark mode";
-      themeToggle.setAttribute("aria-label", label);
-      themeToggle.setAttribute("title", label);
-    }
-
-    setTheme(savedTheme === "dark" ? "dark" : "light");
-    themeToggle.addEventListener("click", () => {
-      setTheme(root.dataset.theme === "dark" ? "light" : "dark");
-    });
-
-    const publicationTabs = document.querySelector(".publication-tabs");
-    const topicTabs = [...publicationTabs.querySelectorAll(".topic-tab")];
-    const topicPanels = topicTabs.map(tab => document.getElementById(tab.getAttribute("aria-controls")));
-
-    // Keep the overview in sync with the highlighted papers in each topic.
-    const overviewList = document.querySelector("#papers-overview .publication-list");
-    const featuredPapers = [...document.querySelectorAll(".topic-panel .publication.featured")];
-    featuredPapers.sort((a, b) =>
-      Number(a.hasAttribute("data-overview-last")) - Number(b.hasAttribute("data-overview-last")) ||
-      Number(b.querySelector(".pub-meta span").textContent) - Number(a.querySelector(".pub-meta span").textContent)
-    );
-    overviewList.append(...featuredPapers.map(paper => paper.cloneNode(true)));
-
-    function selectTopic(index, focus = false) {
-      topicTabs.forEach((tab, i) => {
-        const selected = i === index;
-        tab.setAttribute("aria-selected", String(selected));
-        tab.tabIndex = selected ? 0 : -1;
-        topicPanels[i].hidden = !selected;
-      });
-      if (focus) topicTabs[index].focus();
-    }
-
-    topicTabs.forEach((tab, index) => {
-      tab.addEventListener("click", () => selectTopic(index));
-      tab.addEventListener("keydown", event => {
-        let nextIndex;
-        if (event.key === "ArrowRight") nextIndex = (index + 1) % topicTabs.length;
-        if (event.key === "ArrowLeft") nextIndex = (index - 1 + topicTabs.length) % topicTabs.length;
-        if (event.key === "Home") nextIndex = 0;
-        if (event.key === "End") nextIndex = topicTabs.length - 1;
-        if (nextIndex !== undefined) {
-          event.preventDefault();
-          selectTopic(nextIndex, true);
-        }
-      });
-    });
-    selectTopic(0);
-    publicationTabs.hidden = false;
-
-    const navLinks = [...document.querySelectorAll(".nav-links a")];
-    const navSections = navLinks.map(link => document.querySelector(link.getAttribute("href")));
-    let scrollPending = false;
-
-    function updateNavigation() {
-      let current = navSections[0];
-      const offset = document.querySelector(".site-header").offsetHeight + 72;
-      for (const section of navSections) {
-        if (section.getBoundingClientRect().top <= offset) current = section;
-      }
-      if (Math.ceil(window.scrollY + window.innerHeight) >= document.documentElement.scrollHeight - 2) {
-        current = navSections[navSections.length - 1];
-      }
-      for (const link of navLinks) {
-        if (link.getAttribute("href") === `#${current.id}`) {
-          link.setAttribute("aria-current", "location");
-        } else {
-          link.removeAttribute("aria-current");
-        }
-      }
-      scrollPending = false;
-    }
-
-    window.addEventListener("scroll", () => {
-      if (!scrollPending) {
-        scrollPending = true;
-        requestAnimationFrame(updateNavigation);
-      }
-    }, { passive: true });
-    window.addEventListener("resize", updateNavigation);
-    updateNavigation();
-
-  </script>
 </body>
 </html>
